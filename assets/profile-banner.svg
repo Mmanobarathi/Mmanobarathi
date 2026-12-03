@@ -1,0 +1,10 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" aria-labelledby="title">
+  <title id="title">Manobarathi Madavan</title>
+  <rect x="1" y="1" width="958" height="248" rx="18" fill="#141816" stroke="#394a40" stroke-width="2"/>
+  <path d="M56 59h38M56 194h848" stroke="#819b86"/>
+  <text x="54" y="130" fill="#f3f0e7" font-family="Georgia, serif" font-size="58">Manobarathi Madavan</text>
+  <text x="57" y="167" fill="#bfd0bc" font-family="Arial, sans-serif" font-size="20" letter-spacing="1">Language · Data · Trier, Germany</text>
+  <g fill="none" stroke="#99b89c" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M804 176c31-29 46-55 65-113M831 145c-27-6-38-24-38-45 24 6 36 22 38 45zm11-16c11-24 29-34 51-32-11 20-28 31-51 32zm12-23c-20-10-25-27-21-46 17 10 24 27 21 46zm12-25c0-23 10-37 27-43-1 20-10 35-27 43z"/>
+  </g>
+</svg>
