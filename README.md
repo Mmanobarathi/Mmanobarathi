@@ -16,3 +16,9 @@ In the meantime, job descriptions have introduced me to a linguistic puzzle of t
 If our interests overlap, I’d love to hear from you.
 
 ![](assets/meadow-divider.svg)
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/manobarathi242/">
+    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-315344?style=flat&logo=linkedin&logoColor=white" alt="Connect with me on LinkedIn">
+  </a>
+</p>
