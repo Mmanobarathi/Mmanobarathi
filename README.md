@@ -1,3 +1,6 @@
+![Manobarathi Madavan — profile banner](assets/profile-banner.svg)
+
+
 # Hi, I’m Manobarathi Madavan 🌿
 
 You can call me Mano. I moved from Chennai, India, to Trier, Germany, where I’m pursuing a master’s in Natural Language Processing at the University of Trier.
