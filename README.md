@@ -15,3 +15,4 @@ In the meantime, job descriptions have introduced me to a linguistic puzzle of t
 
 If our interests overlap, I’d love to hear from you.
 
+![](assets/meadow-divider.svg)
