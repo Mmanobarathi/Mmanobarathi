@@ -1,4 +1,4 @@
-![Manobarathi Madavan — profile banner](assets/profile-banner.svg)
+![Manobarathi Madavan — meadow from morning to night](assets/meadow-morning-to-night.gif)
 
 
 # Hi, I’m Manobarathi Madavan 🌿
