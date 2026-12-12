@@ -20,7 +20,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/manobarathi242"><img src="assets/contact.svg" width="100%" alt="Let's talk. Message me on LinkedIn."></a>
+  <a href="https://www.linkedin.com/in/manobarathi242"><img src="assets/contact.svg?v=2" width="100%" alt="Let's talk. Message me on LinkedIn."></a>
 </p>
+
 
 
