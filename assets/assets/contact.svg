@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="200" viewBox="0 0 840 200" role="img" aria-label="Let's talk. If our interests overlap and you'd like to connect, I'd love to hear from you. Reach out to me on LinkedIn."><title>Let's talk. If our interests overlap and you'd like to connect, I'd love to hear from you. Reach out to me on LinkedIn.</title><style>
+text{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif}
+.mono{font-family:ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace}
+.arc{fill:none;stroke:#2f8cf0;stroke-width:1.8;stroke-linecap:round;stroke-dasharray:400;stroke-dashoffset:400;animation:d 1.2s ease-out forwards}
+.fade{opacity:0;animation:f .8s ease-out forwards}
+@keyframes d{to{stroke-dashoffset:0}}
+@keyframes f{to{opacity:1}}
+@media (prefers-reduced-motion: reduce){.arc{animation:none;stroke-dashoffset:0}.fade{animation:none;opacity:1}}
+</style><clipPath id="cc"><rect width="840" height="200" rx="22"/></clipPath><g clip-path="url(#cc)"><rect width="840" height="200" fill="#0c2340"/><circle cx="800" cy="200" r="130" fill="#13305a"/></g><text x="40" y="70" font-size="34" font-weight="700" fill="#eaf4ff" letter-spacing="-0.6">Let’s talk.</text><text x="40" y="108" font-size="16" fill="#c9dcf3"><tspan x="40" dy="0">If our interests overlap and you’d like to connect,</tspan><tspan x="40" dy="24">I’d love to hear from you. Reach out to me on </tspan><tspan fill="#8cc8ff" font-weight="600">LinkedIn</tspan><tspan>.</tspan></text><rect x="588" y="74" width="212" height="52" rx="14" fill="#8cc8ff"/><text x="694" y="106" font-size="16" font-weight="700" fill="#0c2340" text-anchor="middle">Message me on LinkedIn</text></svg>
