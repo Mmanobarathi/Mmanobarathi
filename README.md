@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/banner.svg?v=2" width="100%" alt="Hi, I'm Manobarathi Madavan. You can call me Mano. NLP student in Trier, Germany.">
+  <img src="assets/banner.svg?v=3" width="100%" alt="Hi, I'm Manobarathi Madavan. You can call me Mano. NLP student in Trier, Germany.">
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="About me: NLP master's student in Trier who moved from Chennai. BSc Computer Science, MBA in AI and Data Science. Open to working-student roles and internships in software development, AI, data science and language technology.">
+  <img src="assets/about.svg?v=2" width="100%" alt="About me: NLP master's student in Trier who moved from Chennai. BSc Computer Science, MBA in AI and Data Science. Open to working-student roles and internships in NLP, language technology, AI and business.">
 </p>
 
 <p align="center">
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/manobarathi242"><img src="assets/contact.svg?v=2" width="100%" alt="Let's talk. Message me on LinkedIn."></a>
+  <a href="https://www.linkedin.com/in/manobarathi242"><img src="assets/contact.svg?v=3" width="100%" alt="Let's talk. Message me on LinkedIn."></a>
 </p>
 
 
