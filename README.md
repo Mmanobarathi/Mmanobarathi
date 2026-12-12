@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg?v=3" width="100%" alt="Hi, I'm Manobarathi Madavan. You can call me Mano. NLP student in Trier, Germany.">
+  <img src="assets/banner.svg?v=4" width="100%" alt="Hi, I'm Manobarathi Madavan. You can call me Mano. NLP student in Trier, Germany.">
 </p>
 
 <p align="center">
@@ -22,6 +22,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/manobarathi242"><img src="assets/contact.svg?v=3" width="100%" alt="Let's talk. Message me on LinkedIn."></a>
 </p>
+
 
 
 
