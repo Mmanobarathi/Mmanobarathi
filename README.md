@@ -1,37 +1,26 @@
-![Morning meadow with swaying trees and drifting petals](assets/morning-meadow-breeze.gif)
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Hi, I'm Manobarathi. You can call me Mano. NLP student in Trier, Germany.">
+</p>
+
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="About me: NLP master's student in Trier who moved from Chennai. BSc Computer Science, MBA in AI and Data Science. Open to working-student roles and internships in software development, AI, data science and language technology.">
+</p>
+
+<p align="center">
+  <img src="assets/path.svg" width="100%" alt="How I got here: BSc Computer Science, MBA in AI and Data Science, now MSc NLP at the University of Trier.">
+</p>
+
+<p align="center">
+  <a href="https://github.com/Mmanobarathi/Beyond-Sycophantic-Reversal"><img src="assets/project-beyond-sycophantic-reversal.svg" width="49%" alt="Beyond Sycophantic Reversal"></a>
+  <a href="https://github.com/Mmanobarathi/Small-Sample-Effects-on-Decoding-Strategy-Rankings"><img src="assets/project-decoding-strategy-rankings.svg" width="49%" alt="Small-Sample Effects on Decoding Strategy Rankings"></a>
+  <a href="https://github.com/Mmanobarathi/Demand-forecasting-with-ABC-Analysis"><img src="assets/project-demand-forecasting.svg" width="49%" alt="Demand Forecasting with ABC Analysis"></a>
+  <a href="https://github.com/Mmanobarathi/Data-Driven-Analysis-of-European-Higher-Education-Outcomes"><img src="assets/project-higher-education-outcomes.svg" width="49%" alt="European Higher Education Outcomes"></a>
+  <a href="https://github.com/Mmanobarathi/road-safety-analytics-python."><img src="assets/project-road-safety-analytics.svg" width="49%" alt="Road Safety Analytics"></a>
+  <a href="https://github.com/Mmanobarathi/predictive-modeling"><img src="assets/project-predictive-modeling.svg" width="49%" alt="Predictive Modeling"></a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/manobarathi242"><img src="assets/contact.svg" width="100%" alt="Let's talk. Message me on LinkedIn."></a>
+</p>
 
 
-<div align="center">
-
-# Hi, I’m Manobarathi Madavan 
-
-</div>
-
-## 👋 About Me
-
-You can call me Mano. I moved from Chennai, India, to Trier, Germany, where I’m pursuing a master’s in Natural Language Processing at the University of Trier.
-
-I have a BSc in Computer Science and an MBA in AI & Data Science. Somewhere between studying how computers work and how people make decisions, I got curious about what happens when the two try to have a conversation. That’s what drew me to NLP.
-
----
-
-## 💡 What I Do
-
-I use GitHub to document what I’m learning through hands-on practice, small experiments, and end-to-end data analysis. I enjoy taking a messy question, figuring out what the data can tell me, and explaining what I found in plain language.
-
-I’m open to working-student roles and internships in software development, AI, data science, and language technology. I’m especially interested in work that connects those skills with real business decisions.
-
----
-
-
-## 🤝 Connect With Me
-
-In the meantime, job descriptions have introduced me to a linguistic puzzle of their own: how much history can fit into the word *beginner*?
-
-If our interests overlap, I’d love to hear from you.
-
-<div align="center">
-
-[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/manobarathi242)
-
-</div>
