@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Hi, I'm Manobarathi Madavan. You can call me Mano. NLP student in Trier, Germany.">
+  <img src="assets/banner.svg?v=2" width="100%" alt="Hi, I'm Manobarathi Madavan. You can call me Mano. NLP student in Trier, Germany.">
 </p>
 
 <p align="center">
